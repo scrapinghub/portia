@@ -98,7 +98,7 @@ class PortiaNetworkManager(SplashQNetworkAccessManager):
                 self._raw_html = ''
                 self._url = ''
                 reply.readyRead.connect(self._ready_read)
-        except:
+        except Exception:
             log.err()
         finally:
             return reply
