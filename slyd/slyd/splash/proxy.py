@@ -80,7 +80,7 @@ class ProxyResource(Resource):
         try:
             user.tab.http_client.get(url, cb, headers={'referer': referer})
             return NOT_DONE_YET
-        except:
+        except Exception:
             # Sometimes the browser frame has been freed and we get a
             # "underlying C/C++ object has been deleted" error. Not sure if we
             # can do something to avoid it, but if it happens we proxy the
